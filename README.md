@@ -4,7 +4,6 @@
 impact development (LID) allocation in EPA SWMM.**
 
 [![tests](https://github.com/OWNER/lidbench/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/lidbench/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 [![licence: GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-blue.svg)](LICENSE)
 
 Deciding how much green roof, permeable pavement and bioretention to build, and
