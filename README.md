@@ -76,14 +76,14 @@ lidbench score runs.csv              # gaps, tie rates, pairwise tests
 
 ## The benchmark
 
-| network | subcatchments | area (ha) | imperv. % | zones | *D* | s/eval | noise floor % | window (h) |
-|---|---|---|---|---|---|---|---|---|
-| Theta | 2 | 200.0 | 25.0 | 2 | 6 | 0.069 | 1.09 | 12 |
-| Astlingen | 10 | 180.2 | 100.0 | 5 | 15 | 0.084 | 0.94 | 12 |
-| Lancaster | 29 | 66.9 | 47.8 | 8 | 24 | 0.192 | 1.43 | 12 |
-| Gamma | 19 | 83.3 | 61.4 | 8 | 24 | 0.233 | 2.96 | 24 |
-| Epsilon | 21 | 6729.0 | 41.0 | 8 | 24 | 0.580 | 3.16 | 12 |
-| Beta | 165 | 131.5 | 47.8 | 8 | 24 | 18.453 | 1.79 | 24 |
+| network | subcatchments | area (ha) | imperv. % | zones | *D* | s/eval | 
+|---|---|---|---|---|---|---|
+| Theta | 2 | 200.0 | 25.0 | 2 | 6 | 0.069 |
+| Astlingen | 10 | 180.2 | 100.0 | 5 | 15 | 0.084 |
+| Lancaster | 29 | 66.9 | 47.8 | 8 | 24 | 0.192 |
+| Gamma | 19 | 83.3 | 61.4 | 8 | 24 | 0.233 |
+| Epsilon | 21 | 6729.0 | 41.0 | 8 | 24 | 0.580 |
+| Beta | 165 | 131.5 | 47.8 | 8 | 24 | 18.453 |
 
 `s/eval` is one SWMM evaluation on the reference machine, and it is what fixes
 what any budget costs: 150 evaluations is 10 s on Theta and 46 min on Beta.
