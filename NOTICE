@@ -1,0 +1,47 @@
+LIDBench
+Copyright (C) 2026 LIDBench authors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See the LICENSE file for the full text.
+
+-------------------------------------------------------------------------------
+THIRD-PARTY MATERIAL
+-------------------------------------------------------------------------------
+
+The benchmark network models in src/lidbench/data/networks/ are derived works.
+LIDBench is licensed GPL-3.0-or-later in part so that these may be redistributed
+on terms compatible with their sources.
+
+1. pystorms  --  theta, zeta, gamma, epsilon, beta
+
+   Derived from the pystorms benchmark scenarios (kLabUM, University of
+   Michigan), which are distributed under the GNU General Public License v3.0.
+
+     Rimer SP, Mullapudi A, Troutman SC, Ewing G, Bowes BD, Akin AA, Sadler JM,
+     Chaudhary AK, Goodall JL, Behl M, Kerkez B (2023) pystorms: a simulation
+     sandbox for the development and evaluation of stormwater control
+     algorithms. Environmental Modelling & Software 162:105635.
+     https://doi.org/10.1016/j.envsoft.2023.105635
+     https://github.com/kLabUM/pystorms
+
+   The zeta scenario is itself based on the Astlingen benchmark network for
+   integrated urban drainage control.
+
+2. US Environmental Protection Agency  --  lancaster
+
+   Derived from the SWMM distribution example RUNOFF3 (Steven's Avenue Drainage
+   District, Lancaster, Pennsylvania). A work of the US Government, in the
+   public domain in the United States.
+
+3. EPA SWMM 5
+
+   LIDBench calls the EPA Storm Water Management Model through pyswmm. SWMM is
+   public-domain software of the US Environmental Protection Agency and is not
+   redistributed here.
+
+What was changed in each model, and the known continuity issues each carries,
+are documented in src/lidbench/data/networks/PROVENANCE.md. No model
+distributed here is calibrated, and no result obtained from one supports a
+claim about a real catchment.
