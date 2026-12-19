@@ -1,0 +1,61 @@
+MIT License
+
+Copyright (c) 2026 LIDBench authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+NOTE ON THE BENCHMARK DATA (src/lidbench/data/)
+
+The MIT licence above covers the LIDBench source code only.
+
+The network models distributed under src/lidbench/data/networks/ are DERIVED
+WORKS of third-party models and are NOT covered by it:
+
+  theta, zeta, gamma, epsilon, beta   derived from pystorms (kLabUM),
+                                      which is licensed GNU GPL-3.0
+  lancaster                           derived from an EPA SWMM distribution
+                                      example; US Government work, public domain
+
+GPL-3.0 is a strong copyleft licence. Distributing modified copies of a
+GPL-3.0 work requires that those copies also be distributed under GPL-3.0.
+The five derived .inp files therefore cannot simply be released under MIT.
+
+>>> DECIDE THIS BEFORE MAKING THE REPOSITORY PUBLIC. <<<
+
+Three workable options, in the order we would recommend them:
+
+  A. Do not redistribute the derived models. Ship only the build script, which
+     installs pystorms as a dependency and regenerates the LID models locally.
+     The repository then contains no GPL-derived file and the MIT licence
+     stands unqualified. This is the cleanest option and the build script
+     already exists (scripts/build_benchmark_data.py).
+
+  B. Release the whole repository under GPL-3.0. Simplest and unambiguously
+     compliant; the cost is that downstream users inherit copyleft.
+
+  C. Keep the code MIT and license src/lidbench/data/networks/ separately under
+     GPL-3.0, with this notice retained. Defensible, because the Python code is
+     not a derivative work of the hydraulic models, but it is the option most
+     likely to be questioned.
+
+See src/lidbench/data/networks/PROVENANCE.md for what was changed in each
+model, and cite Rimer et al. (2023), Environmental Modelling & Software,
+https://doi.org/10.1016/j.envsoft.2023.105635 for pystorms.

@@ -1,0 +1,15 @@
+{
+  "name": "lancaster",
+  "label": "Lancaster",
+  "us_units": true,
+  "n_sub": 29,
+  "n_zones": 8,
+  "area_ha": 66.9,
+  "imperv_pct": 47.8,
+  "max_lid_pct": 30.0,
+  "window_h": 12,
+  "s_per_eval": 0.192,
+  "noise_pct": 1.434775063335119,
+  "base_flood_m3": 15463.0,
+  "max_reduction_pct": 41.3
+}

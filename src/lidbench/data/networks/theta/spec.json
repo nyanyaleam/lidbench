@@ -1,0 +1,15 @@
+{
+  "name": "theta",
+  "label": "Theta",
+  "us_units": false,
+  "n_sub": 2,
+  "n_zones": 2,
+  "area_ha": 200.0,
+  "imperv_pct": 25.0,
+  "max_lid_pct": 15.7,
+  "window_h": 12,
+  "s_per_eval": 0.069,
+  "noise_pct": 1.0902789595047102,
+  "base_flood_m3": 51509.0,
+  "max_reduction_pct": 46.1
+}
