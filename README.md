@@ -174,19 +174,7 @@ That is roughly 50 CPU-hours, dominated by Beta. `--networks cheap` drops Beta
 and Epsilon and finishes in about 20 minutes. The published numbers are in
 `src/lidbench/data/reference/` and `lidbench reference` prints them.
 
-## What this is not
 
-- **Not a prediction tool.** Every network is uncalibrated and every storm is
-  generic rather than drawn from local IDF curves. Nothing here supports a
-  claim about a real catchment.
-- **Not a SWMM emulator.** Every objective value comes from a SWMM run. The
-  surrogates decide which design to simulate next; they never stand in for the
-  simulator.
-- **Not a complete account of what NBS are for.** The objective is one
-  flood-volume term and one cost term. Reviews of this literature catalogue
-  dozens of objectives and hundreds of assessment criteria; LIDBench asks
-  whether a search procedure finds the optimum of a *stated* objective, not
-  whether that objective is the one a city should adopt.
 
 ## Documentation
 
